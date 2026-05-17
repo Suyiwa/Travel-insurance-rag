@@ -1,0 +1,19 @@
+# 旅平險 AI 專員 - 套件需求
+# 安裝：pip install -r requirements.txt
+
+# PDF 解析
+pdfplumber>=0.10.0
+
+# 語意向量化（支援中文）
+sentence-transformers>=2.7.0
+
+# 向量資料庫
+faiss-cpu>=1.8.0
+
+# LLM API
+groq>=0.9.0         # Groq（主要，免費） - 需設定 GROQ_API_KEY
+# anthropic>=0.40.0 # Claude（選用）     - 需設定 ANTHROPIC_API_KEY
+# openai>=1.30.0    # GPT（選用）        - 需設定 OPENAI_API_KEY
+
+# 數值計算
+numpy>=1.24.0
